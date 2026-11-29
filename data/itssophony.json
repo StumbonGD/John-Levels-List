@@ -8,6 +8,7 @@
     "percentToQualify": "100",
     "fps": "CBF/CBS Only",
     "alternating": "Allowed for no reason",
+    "cbf": "Required",
     "records": [
         {
             "user": "Jombos",
@@ -30,6 +31,12 @@
         {
             "user": "kelix",
             "link": "https://discord.com/channels/1563139283726893109/1573685100925816906/1573685100925816906",
+            "hz": "CBS",
+            "percent": 100
+        },
+        {
+            "user": "kREVIVE",
+            "link": "https://www.youtube.com/watch?v=hXWiYFxUN0Q",
             "hz": "CBS",
             "percent": 100
         }
