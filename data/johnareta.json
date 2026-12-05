@@ -1,13 +1,13 @@
 {
     "id": 151129281,
     "name": "Johnareta",
-    "author": "kelix",
+    "author": "kelix31",
     "creators": ["kelix"],
     "verifier": "kelix",
     "verification": "https://youtu.be/pxxU0VaLeAk",
     "percentToQualify": "100",
     "fps": "Any",
-    "alternating": "No",
+    "alternating": "Unnecessary",
     "records": [
         {
             "user": "ImSaturnN",
