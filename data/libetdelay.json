@@ -9,5 +9,11 @@
     "fps": "Any",
     "alternating": "Unnecessary",
     "records": [
+        {
+            "user": "kelix",
+            "link": "https://youtu.be/ejfU8ZUzEPY",
+            "hz": "240",
+            "percent": 100
+        }
     ]
 }
