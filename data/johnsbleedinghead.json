@@ -33,6 +33,12 @@
             "link": "https://www.youtube.com/watch?v=SnhURlZyz4U",
             "hz": "240",
             "percent": 100
+        },
+        {
+            "user": "Something",
+            "link": "https://discord.com/channels/1563139283726893109/1585024046511169668/1585027323068022795",
+            "hz": "CBF",
+            "percent": 100
         }
     ]
 }
