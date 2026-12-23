@@ -27,6 +27,12 @@
             "link": "https://www.youtube.com/watch?v=qM7DCKo9XVA",
             "hz": "240",
             "percent": 100
+        },
+        {
+            "user": "Something",
+            "link": "https://youtu.be/wuJOckaF4Zo",
+            "hz": "CBF",
+            "percent": 100
         }
     ]
 }
