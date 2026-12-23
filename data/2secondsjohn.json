@@ -10,5 +10,11 @@
     "alternating": "Recommended",
     "cbf": "Unnecessary",
     "records": [
+        {
+            "user": "StumbonGD",
+            "link": "https://youtu.be/2vyK_Ju0Vf4",
+            "hz": "CBF",
+            "percent": 100
+        }
     ]
 }
