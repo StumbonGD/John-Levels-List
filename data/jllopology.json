@@ -9,5 +9,11 @@
     "fps": "Any",
     "alternating": "Unnecessary",
     "records": [
+        {
+            "user": "kelix",
+            "link": "https://discord.com/channels/1563139283726893109/1585224348267061378/1585224348267061378",
+            "hz": "240",
+            "percent": 100
+        }
     ]
 }
