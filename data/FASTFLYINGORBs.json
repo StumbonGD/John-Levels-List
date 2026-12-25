@@ -10,5 +10,17 @@
     "alternating": "Allowed",
     "cbf": "Allowed",
     "records": [
+        {
+            "user": "kREVIVE",
+            "link": "https://www.youtube.com/watch?v=rHj8XbXeIIo",
+            "hz": "240",
+            "percent": 100
+        },
+        {
+            "user": "Something",
+            "link": "https://discord.com/channels/1563139283726893109/1586044568632164524/1586044568632164524",
+            "hz": "CBF",
+            "percent": 100
+        }
     ]
 }
