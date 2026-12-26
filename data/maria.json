@@ -10,5 +10,11 @@
     "alternating": "No",
     "cbf": "No",
     "records": [
+        {
+            "user": "kelix",
+            "link": "https://discord.com/channels/1563139283726893109/1586215600546513156/1586317399362244650",
+            "hz": "60",
+            "percent": 100
+        }
     ]
 }
