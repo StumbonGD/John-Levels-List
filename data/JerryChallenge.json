@@ -6,7 +6,7 @@
     "verifier": "Something",
     "verification": "https://youtu.be/74duzEZLMzU",
     "percentToQualify": "100",
-    "fps": "Any",
+    "fps": "60",
     "alternating": "Recommended",
     "cbf": "Unnecessary",
     "records": [
