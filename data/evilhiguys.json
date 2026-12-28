@@ -8,7 +8,7 @@
     "percentToQualify": "100",
     "fps": "Any",
     "alternating": "Allowed",
-    "cbf": "Allowed",
+    "cbf": "No",
     "records": [
     ]
 }
