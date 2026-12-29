@@ -10,5 +10,11 @@
     "alternating": "2P/Alternating",
     "cbf": "Allowed",
     "records": [
+        {
+            "user": "kREVIVE",
+            "link": "https://www.youtube.com/watch?v=C1VelcFqXDk",
+            "hz": "240",
+            "percent": 100
+        }
     ]
 }
