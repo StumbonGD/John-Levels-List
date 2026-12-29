@@ -10,5 +10,11 @@
     "alternating": "Allowed",
     "cbf": "No",
     "records": [
+        {
+            "user": "kelix",
+            "link": "https://www.youtube.com/watch?v=HE8gIzfJKCQ",
+            "hz": "240",
+            "percent": 100
+        }
     ]
 }
