@@ -10,5 +10,11 @@
     "alternating": "Platformer",
     "cbf": "Allowed",
     "records": [
+        {
+            "user": "kREVIVE",
+            "link": "https://www.youtube.com/watch?v=b4RdsXlSRHk",
+            "hz": "240",
+            "percent": 100
+        }
     ]
 }
